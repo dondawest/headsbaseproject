@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Headbase - Overview</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <div class="layout">
+
+    <!-- ========== SIDEBAR ========== -->
+    <aside class="sidebar" id="sidebar">
+    <button class="sidebar-toggle" id="sidebarToggle">☰</button>
+    <div class="brand">
+        <div class="brand-logo">H</div>
+        <div>
+          <div class="brand-name">Headbase</div>
+          <div class="brand-sub">Talent Acquisition OS</div>
+        </div>
+      </div>
+
+
+           <p class="nav-title">Workspace</p>
+      <nav>
+        <a href="#" class="nav-item active"><span class="icon">▦</span> Overview</a>
+        <a href="#" class="nav-item"><span class="icon">💼</span> Jobs</a>
+        <a href="#" class="nav-item"><span class="icon">👥</span> Candidates</a>
+        <a href="#" class="nav-item"><span class="icon">⑂</span> Applications</a>
+        <a href="#" class="nav-item"><span class="icon">📅</span> Interviews</a>
+        <a href="#" class="nav-item"><span class="icon">📄</span> Clients</a>
+      </nav>
+      <hr>
+
+      <p class="nav-title">Talent Intelligence</p>
+      <nav>
+        <a href="#" class="nav-item"><span class="icon">✦</span> AI Matching</a>
+        <a href="#" class="nav-item"><span class="icon">🔍</span> Talent Search</a>
+        <a href="#" class="nav-item"><span class="icon">☰</span> Talent Pools</a>
+        <a href="#" class="nav-item"><span class="icon">⚯</span> Talent Network</a>
+      </nav>
+
+      <hr>
+
+      <p class="nav-title">Operations</p>
+      <nav>
+        <a href="#" class="nav-item"><span class="icon">⚙</span> Automation</a>
+        <a href="#" class="nav-item"><span class="icon">📊</span> Analytics</a>
+        <a href="#" class="nav-item"><span class="icon">✉</span> Communications</a>
+        <a href="#" class="nav-item"><span class="icon">⚒</span> Administration</a>
+      </nav>
+    </aside>
+
+    <!-- ========== MAIN AREA ========== -->
+    <div class="main">
+
+      <!-- Top bar -->
+      <header class="topbar">
+        <div class="breadcrumb">Headbase › <strong>Overview</strong></div>
+
+        <div class="search-box">
+          <span class="icon">🔍</span>
+          <input type="text" id="search" placeholder="Search candidates, jobs, clients...">
+          <kbd>⌘K</kbd>
+        </div>
+
+        <button class="btn-ai" id="ask-ai">✦ Ask Headbase AI</button>
+        <button class="bell" id="bell">🔔</button>
+        <div class="avatar">AM</div>
+      </header>
+
+      <!-- Page content -->
+      <main class="content">
+
+        <!-- Greeting -->
+        <section class="greeting">
+          <div class="welcome">
+
+            <h1>wellcome, Ahsan</h1>
+            <p>Here's how Headbase is performing — Monday, Nov 30</p>
+          </div>
+      
+            
+          </div>
+          <div class="greeting-actions">
+            <button class="btn-light" id="date-range">Last 30 days</button>
+            <button class="btn-primary" id="new-job">+ New job</button>
+          </div>
+        </section>
+
+        <!-- AI box -->
+        <section class="ai-box">
+          <div class="ai-row">
+            <div class="ai-icon">✦</div>
+            <input type="text" id="ai-input" placeholder="Ask Headbase AI to find candidates, explain a hard-to-fill job, or plan your next move...">
+            <kbd>⌘J</kbd>
+            <button class="ai-send" id="ai-send">↑</button>
+          </div>
+          <div class="ai-suggestions">
+            <span class="try">Try</span>
+            <button class="chip">✦ Find candidates for Plant Operations Manager</button>
+            <button class="chip">✦ Why is Construction Superintendent hard to fill?</button>
+            <button class="chip">✦ Rediscover previous applicants</button>
+            <button class="chip">✦ Summarize John Smith</button>
+            <button class="chip">✦ What should I do next?</button>
+          </div>
+        </section>
+
+        <!-- Stat cards -->
+        <section class="stats">
+          <div class="card stat-card">
+            <p class="stat-label">Open jobs</p>
+            <p class="stat-number">48</p>
+            <p class="stat-note"><span class="badge up">+6</span> 12 marked urgent</p>
+          </div>
+
+          <div class="card stat-card">
+            <p class="stat-label">Submissions</p>
+            <p class="stat-number">312</p>
+            <p class="stat-note"><span class="badge up">+8.4%</span> 124 via Talent Network</p>
+          </div>
+
+          <div class="card stat-card">
+            <p class="stat-label">Interviews</p>
+            <p class="stat-number">86</p>
+            <p class="stat-note"><span class="badge up">+21%</span> 27.6% sub → interview</p>
+          </div>
+
+          <div class="card stat-card wide">
+            <p class="stat-label">Placements</p>
+            <p class="stat-number">19</p>
+            <p class="stat-note"><span class="badge down">−2</span> $412K placement revenue</p>
+          </div>
+        </section>
+
+        <!-- Funnel -->
+        <section class="card funnel">
+          <div class="funnel-head">
+            <div>
+              <h2>Recruitment funnel</h2>
+              <p>Last 30 days · all clients</p>
+            </div>
+            <div class="tabs">
+              <button class="tab active">All</button>
+              <button class="tab">Internal</button>
+              <button class="tab">HTN</button>
+            </div>
+          </div>
+
+          <div class="funnel-row">
+            <span class="funnel-label">Sourced</span>
+            <div class="bar-track"><div class="bar" style="width: 100%;"></div></div>
+            <span class="funnel-value">1,240</span>
+          </div>
+          <div class="funnel-row">
+            <span class="funnel-label">Screened</span>
+            <div class="bar-track"><div class="bar" style="width: 62%;"></div></div>
+            <span class="funnel-value">768</span>
+          </div>
+          <div class="funnel-row">
+            <span class="funnel-label">Submitted</span>
+            <div class="bar-track"><div class="bar" style="width: 25%;"></div></div>
+            <span class="funnel-value">312</span>
+          </div>
+          <div class="funnel-row">
+            <span class="funnel-label">Interviewed</span>
+            <div class="bar-track"><div class="bar" style="width: 7%;"></div></div>
+            <span class="funnel-value">86</span>
+          </div>
+          <div class="funnel-row">
+            <span class="funnel-label">Placed</span>
+            <div class="bar-track"><div class="bar" style="width: 1.5%;"></div></div>
+            <span class="funnel-value">19</span>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- ========== POPUP (hidden until the "+ New job" button is clicked) ========== -->
+  <div class="modal-overlay" id="modal">
+    <div class="modal-box">
+      <h3>Create a new job</h3>
+      <input type="text" placeholder="Job title">
+      <input type="text" placeholder="Client">
+      <div class="modal-actions">
+        <button class="btn-light" id="close-modal">Cancel</button>
+        <button class="btn-primary">Save job</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
+
+      
+
+       
